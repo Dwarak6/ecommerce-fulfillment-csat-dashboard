@@ -1,0 +1,31 @@
+# Excel temporary / lock files
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+*.tmp
+
+# Office autosave / backup files
+*.bak
+*.asd
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+
+# Python artifacts (if future analysis scripts are added)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
