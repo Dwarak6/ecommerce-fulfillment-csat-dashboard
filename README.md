@@ -54,7 +54,7 @@ An Excel dashboard analysing 2,400 e-commerce orders from January to March 2025.
 
 ## Screenshots
 
-![Dashboard preview](screenshots/dashboard-preview.png)
+go through the above files
 
 The preview above was rendered with LibreOffice, so some charts and slicers may look different from Excel. Replace it with a screenshot taken in Excel when possible.
 
