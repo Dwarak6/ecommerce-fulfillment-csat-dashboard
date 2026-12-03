@@ -42,15 +42,15 @@ This project brings those questions together in an **Excel dashboard** built aro
 
 ## ✨ What this project helps answer
 
-- 📈 **Performance:** How does order activity and sales amount change over the 13-week period?
-- 🛒 **Shopping behaviour:** Which order modes do customers use?
-- 📦 **Product demand:** Which products contribute most to the orders and quantities?
-- 👥 **Customer mix:** What does the recorded customer-gender split look like?
-- 🗺️ **Geography:** Which California counties have the greatest order activity?
-- 🚚 **Fulfillment:** How many days does it take to deliver an order?
-- ⭐ **Customer satisfaction:** What is the average customer rating, and how does it vary over time?
+- **Performance:** How does order activity and sales amount change over the 13-week period?
+- **Shopping behaviour:** Which order modes do customers use?
+- **Product demand:** Which products contribute most to the orders and quantities?
+- **Customer mix:** What does the recorded customer-gender split look like?
+- **Geography:** Which California counties have the greatest order activity?
+- **Fulfillment:** How many days does it take to deliver an order?
+- **Customer satisfaction:** What is the average customer rating, and how does it vary over time?
 
-## 🧭 Dashboard tour
+## Dashboard tour
 
 The workbook's `Dashboard` sheet contains six charts arranged to give a compact overview of the analysis. The supporting `pivot` sheet contains the summarized calculations and helper ranges used by the dashboard.
 
@@ -62,6 +62,9 @@ The workbook's `Dashboard` sheet contains six charts arranged to give a compact 
 | Customer split | Distribution of recorded gender categories |
 | Geographic view | County-level activity within California |
 | Delivery and CSAT views | Fulfillment duration and customer-rating patterns |
+
+<img width="1825" height="828" alt="Screenshot (75)" src="https://github.com/user-attachments/assets/6918cb44-4a05-4527-96c3-c06ab59154d5" />
+
 
 <details>
 <summary><strong>🔎 How to explore the dashboard</strong> — click to expand</summary>
@@ -77,7 +80,7 @@ The workbook's `Dashboard` sheet contains six charts arranged to give a compact 
 
 </details>
 
-## 📊 Dataset at a glance
+## Dataset at a glance
 
 The workbook contains **2,400 rows and 15 columns** in the `Data` worksheet.
 
@@ -95,6 +98,9 @@ The workbook contains **2,400 rows and 15 columns** in the `Data` worksheet.
 | Average customer rating | 3.96 / 5 |
 | Average delivery duration | 2.34 days |
 
+<img width="1920" height="729" alt="Screenshot (74)" src="https://github.com/user-attachments/assets/60938f90-4c37-4719-b325-6769dd201649" />
+
+
 <details>
 <summary><strong>🧾 Important data notes</strong> — read before interpreting the numbers</summary>
 
@@ -107,7 +113,7 @@ The workbook contains **2,400 rows and 15 columns** in the `Data` worksheet.
 
 </details>
 
-## 🎯 Business questions & analysis
+## Business questions & analysis
 
 The project is organized around business questions rather than a list of charts. This helps connect each visual to a decision or investigation.
 
@@ -130,7 +136,7 @@ The project is organized around business questions rather than a list of charts.
 - **Average Rating:** mean of `Rating C`, on the source's 1–5 scale.
 - **Average Days to Deliver:** mean of `Days to Deliver`.
 
-## 🧠 Selected observations from the supplied workbook
+## Selected observations from the supplied workbook
 
 These figures are calculated from the workbook's `Data` sheet and provide a starting point for interpretation:
 
@@ -143,7 +149,7 @@ These figures are calculated from the workbook's `Data` sheet and provide a star
 7. **135 records have a blank `Customer Gender` value**; this should be considered when interpreting customer-segment charts.
 
 <details>
-<summary><strong>💡 Analyst's interpretation prompts</strong> — use these in a portfolio walkthrough</summary>
+<summary><strong> Analyst's interpretation prompts</strong> — use these in a portfolio walkthrough</summary>
 
 - Does the order mode with the most transactions also generate the greatest total amount?
 - Are the most frequently purchased products also the products with the highest sales amount?
@@ -156,7 +162,7 @@ These are investigation prompts, not claims that the workbook has already proven
 
 </details>
 
-## 🗂️ Workbook structure
+## Workbook structure
 
 ```text
 E-Commerce-Retail-Analytics/
@@ -176,10 +182,9 @@ E-Commerce-Retail-Analytics/
 | `pivot` | Pivot summaries and helper calculations used for analysis |
 | `Questions & KPIs` | KPI list and business questions |
 | `Dashboard` | Main visual dashboard with six charts |
-| `Logo & Colors` | Design references and color palette |
 | `kpis` | Supporting KPI worksheet |
 
-## 🛠️ Tools & techniques
+## Tools & techniques
 
 **Primary tool:** Microsoft Excel
 
@@ -193,7 +198,7 @@ The supplied workbook uses Excel-based analysis components, including:
 
 This repository describes the workbook as supplied. It does not claim that Python, SQL, Power BI or other tools were used to build the dashboard.
 
-## 🚀 How to use this project
+## How to use this project
 
 ### 1. Download or clone the repository
 
@@ -222,7 +227,7 @@ If you add or replace records:
 - Verify KPI values and chart ranges.
 - Recheck the dashboard after refresh.
 
-## 🧪 Try these analyst challenges
+## Try these analyst challenges
 
 Use the workbook to practise explaining data—not just reading charts.
 
@@ -245,7 +250,7 @@ Use the workbook to practise explaining data—not just reading charts.
 
 </details>
 
-## 📷 Dashboard screenshots
+## Dashboard screenshots
 
 Add your own screenshots to a folder named `screenshots` in this repository. Then uncomment and update the image paths below:
 
@@ -259,7 +264,7 @@ Add your own screenshots to a folder named `screenshots` in this repository. The
 
 Screenshots should be readable, cropped to the workbook content, and free of personal information.
 
-## 📁 Repository files
+## Repository files
 
 - `README.md` — project landing page and dashboard guide.
 - `DATA_DICTIONARY.md` — column-by-column explanation of the source data.
@@ -268,7 +273,7 @@ Screenshots should be readable, cropped to the workbook content, and free of per
 - `LICENSE` — MIT License template; update the copyright holder before publishing if you choose to use it.
 - `.gitignore` — excludes common temporary and local files.
 
-## ⚠️ Limitations & responsible interpretation
+## Limitations & responsible interpretation
 
 - The data covers one state only: California.
 - The period is limited to approximately three months of 2025; it should not be treated as a full-year trend.
@@ -278,7 +283,7 @@ Screenshots should be readable, cropped to the workbook content, and free of per
 - Ratings and delivery duration are useful indicators, but they do not capture every part of the customer experience.
 - The workbook's calculations and PivotTables should be refreshed and validated if the source data is changed.
 
-## 🌱 Future improvements
+## Future improvements
 
 - Add slicers for date, product, order mode and county.
 - Add a clear sales / order trend comparison with consistent time labels.
@@ -288,13 +293,23 @@ Screenshots should be readable, cropped to the workbook content, and free of per
 - Add dashboard screenshots and a short demonstration GIF or video.
 - Extend the analysis with Python / Pandas or SQL as a separate, documented enhancement.
 
-## 👤 About this portfolio project
+## About this portfolio project
 
 This project demonstrates an end-to-end Excel analytics workflow: understanding a transaction dataset, organizing business questions, summarizing KPIs, comparing customer and product dimensions, and presenting findings in a dashboard.
 
 If you are reviewing this repository as a recruiter or fellow analyst, the best place to start is the **Dashboard** worksheet, followed by the `pivot` and `Data` worksheets.
 
 ---
+
+## Author
+
+AMBARKAR KHAJA DWARAK
+
+Data Analytics | Excel | SQL | PowerBI | Python
+
+Linkedin:
+https://www.linkedin.com/in/dwarak-ak-118326375/
+
 
 <div align="center">
 
